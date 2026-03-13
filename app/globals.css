@@ -1,12 +1,15 @@
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
-@keyframes fadeIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-@keyframes pop{0%{transform:scale(0.6);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
-@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
-@keyframes ticker{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-40px);opacity:0}}
-@keyframes glow{0%,100%{box-shadow:0 0 30px rgba(245,158,11,0.3)}50%{box-shadow:0 0 80px rgba(245,158,11,0.7),0 0 120px rgba(245,158,11,0.3)}}
-@keyframes countdownRing{from{stroke-dashoffset:0}to{stroke-dashoffset:251}}
-@keyframes slideUp{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:translateY(0)}}
-@keyframes coinFly{0%{transform:translateY(0) scale(1);opacity:1}100%{transform:translateY(-80px) scale(0.3);opacity:0}}
-@keyframes priceFlash{0%,100%{color:inherit}50%{color:#fff}}
+html,body{height:100%}
+body{overflow-x:hidden}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pop{0%{transform:scale(0.5);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+@keyframes glow{0%,100%{box-shadow:0 0 40px rgba(245,158,11,0.4)}50%{box-shadow:0 0 90px rgba(245,158,11,0.8),0 0 140px rgba(245,158,11,0.2)}}
+@keyframes glowGreen{0%,100%{box-shadow:0 0 40px rgba(34,197,94,0.5)}50%{box-shadow:0 0 90px rgba(34,197,94,0.9)}}
+@keyframes glowRed{0%,100%{box-shadow:0 0 40px rgba(239,68,68,0.5)}50%{box-shadow:0 0 90px rgba(239,68,68,0.9)}}
+@keyframes coinFly{0%{transform:translateY(0) scale(1);opacity:1}100%{transform:translateY(-100px) scale(0.3);opacity:0}}
+@keyframes priceUp{0%,100%{color:#fff}50%{color:#22c55e;text-shadow:0 0 20px rgba(34,197,94,0.8)}}
+@keyframes priceDown{0%,100%{color:#fff}50%{color:#ef4444;text-shadow:0 0 20px rgba(239,68,68,0.8)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-8px)}80%{transform:translateX(8px)}}
+@keyframes winPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
